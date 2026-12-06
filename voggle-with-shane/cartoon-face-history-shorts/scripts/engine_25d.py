@@ -1,6 +1,7 @@
 """Reusable 2.5D layered cutout, transparent-PNG cartoon-face, VFX, and audio engine for 9:16 historical shorts (AI with Shane Edition)."""
 
 import math
+import os
 import cv2
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
@@ -271,9 +272,16 @@ def apply_grade_and_vignette(frame, vignette_mask, sepia=0.0):
     return np.clip(f * vignette_mask, 0, 255).astype(np.uint8)
 
 
-def draw_caption(frame, word, progress, font_path="/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"):
+CAPTION_FONT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "assets", "fonts", "Montserrat-ExtraBold.ttf")
+
+
+def draw_caption(frame, word, progress, font_path=None):
+    # GeronimoLogi caption rule: Montserrat ExtraBold, one word, lowercase, no punctuation.
+    word = (word or "").strip().lower().strip(".,!?;:\"'()[]")
     if not word:
         return frame
+    if not font_path or not os.path.exists(font_path):
+        font_path = CAPTION_FONT if os.path.exists(CAPTION_FONT) else "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
     h, w = frame.shape[:2]
     pop = 1.0 + 0.14 * math.exp(-progress * 10.0)
     font = ImageFont.truetype(font_path, int(84 * pop))

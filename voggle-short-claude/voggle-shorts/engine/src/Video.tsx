@@ -1,10 +1,10 @@
 import React from 'react';
 import {AbsoluteFill, Audio, Sequence, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
-import {loadFont} from '@remotion/google-fonts/Nunito';
+import {loadFont} from '@remotion/google-fonts/Montserrat';
 import {Timeline} from './types';
 import {Shot} from './Shot';
 
-const {fontFamily} = loadFont('normal', {weights: ['900'], subsets: ['latin']});
+const {fontFamily} = loadFont('normal', {weights: ['800'], subsets: ['latin']});
 
 // One word at a time, instant swap, MASTER_BLUEPRINT §6.4.
 const Captions: React.FC<{tl: Timeline}> = ({tl}) => {
@@ -17,9 +17,9 @@ const Captions: React.FC<{tl: Timeline}> = ({tl}) => {
   return (
     <AbsoluteFill>
       <div style={{position: 'absolute', left: 0, right: 0, top: 1025 - size * 0.76, textAlign: 'center', whiteSpace: 'nowrap',
-        fontFamily, fontWeight: 900, fontSize: size, lineHeight: 1, color: '#FFFFFF',
+        fontFamily, fontWeight: 800, fontSize: size, lineHeight: 1, color: '#FFFFFF',
         WebkitTextStroke: '14px #000', paintOrder: 'stroke fill', textShadow: '5px 5px 6px rgba(0,0,0,0.85)'}}>
-        {c.text}
+        {c.text.toLowerCase().replace(/[.,!?;:"'()[\]]/g, '')}
       </div>
     </AbsoluteFill>
   );

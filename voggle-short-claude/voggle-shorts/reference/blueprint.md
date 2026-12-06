@@ -265,7 +265,7 @@ There are 19 templates, T1–T19, in `reports/03`: hook tableau, establishing pl
 | property | value |
 |---|---|
 | unit | exactly **one word per caption**, punctuation attached, never wrapped, never empty |
-| font | Nunito Black 900 [Inferred], white `#FFFFFF` |
+| font | Montserrat ExtraBold 800, lowercase only, white `#FFFFFF` |
 | outline | black, 0.65 % of frame width (7 px at 1080) |
 | shadow | soft black, offset +5/+5 px, blur about 6 px |
 | size | 88 px at 1080×1920 (8.1 % of width), centred, **baseline at 53.4 % of height** |
