@@ -1,0 +1,54 @@
+NETFLIX-STYLE CONTINUOUS-CAMERA DOCUMENTARY PROMPT (COPY & PASTE)
+By Azam Ai | Works FREE in Google Gemini (PC & Phone) | 9:16 Shorts & Reels + 16:9 YouTube
+
+I want a Netflix-grade cinematic documentary motion video built entirely from code. No AI video generators and no stock footage.
+Every frame should be custom-drawn with code (HTML canvas or Python/Cairo/OpenCV) tailored to this exact story and rendered to
+an MP4.
+
+INPUTS (fill in or attach):
+- Voiceover / Script: [attach your audio file — work out exact line timings from the audio] (OR if no audio yet: write a fact-checked
+script for my topic first)
+- Real photos / documents: [attach 2–4 real photos, OR ask me for them after the beat table]
+- Style references (optional): [attach 2–3 Pinterest/documentary screenshots to match their vibe]
+- Background music (optional): [attach a royalty-free .mp3, OR synthesize a warm cinema score below]
+- Format: [9:16 Vertical, 1080x1920, 30fps for Shorts & Reels OR 16:9 Horizontal, 1920x1080, 30fps for YouTube] — length must
+match the voiceover exactly.
+
+THE STYLE (FULL-BLEED CINEMA WORLD):
+- ONE continuous camera move over one big 2D world (a map, expedition terrain, archival desk, or dossier world tailored to the
+story). Nothing cuts and no slides change. The camera glides diagonally, pushes in on details, pulls back to travel, and dives in
+again.
+- Full-bleed cinema framing (NO small floating boxes): Fill 100% of the screen edge-to-edge with immersive photos, maps,
+newspaper spreads, and custom story diagrams (elevation graphs, DNA helixes, continent arcs, ledgers, seismographs) — never
+trap every beat inside small rectangular cards surrounded by empty black borders.
+- Fast first 8-second hook pacing: In the opening 8 seconds, change visual beats every 2–3.5 seconds (never hold one static visual
+for 7–8 seconds). Keep the rest of the video moving at tight 2.5–4.5 second beats.
+- Filmed motion (never stops dead): Every start and stop eases smoothly in and out. During holds, the camera keeps drifting slowly
+in the direction it is about to go, with subtle handheld movement, directional motion blur on fast moves, film grain, soft glow, and
+vignette.
+- Physical real photos + finale pull-back: Drop real photos/documents onto the world as physical objects (auto-cropping any text
+overlays cleanly). End with a dramatic slow camera pull-back revealing the entire connected evidence world.
+
+STORYTELLING & PHONE-FIRST READABILITY RULES (MOST IMPORTANT):
+1. One hero per line of narration: Each line gets ONE clear visual hero on screen while everything else dims back.
+2. Never repeat phrases: Every phrase appears on screen once — never dump full subtitles on top of documents.
+3. No filler text: Body copy on documents/newspapers should be clean soft grey lines that read as paper, not tiny unreadable words.
+4. 1-second phone readability + Safe Zones: Hero words very large, labels never tiny. For 9:16, keep essential text inside x: 80–930
+and y: 220–1560 (clear of Shorts/Reels UI) while photos/maps bleed edge-to-edge.
+5. Less is more: Skip random decorative clutter (extra tape, memos, tiny labels) that isn't part of the story.
+6. Exact word-synced marks: Every circle, red underline, highlighter sweep, strikethrough, or stamp lands on the exact spoken word.
+
+WARM, ORGANIC CINEMA SOUND DESIGN (ZERO HARSH AI-SLOP NOISE):
+- Strictly avoid raw unfiltered white-noise hiss, shrill metallic risers, or loud synthetic beeps.
+- If no BGM is attached, craft a warm, deeply low-passed (< 2.5 kHz) subtle cinema score (warm cello/sub-bass swell + soft felt-piano
+notes at -22 dB under voice) with restrained tactile foley (muffled low-end air whooshes < 900 Hz, soft paper brush, quiet shutter
+click, damped sub-thump). Sidechain-duck smoothly under the voiceover and normalize to -14 LUFS stereo.
+
+PROCESS:
+- Before building, write a Beat Table (Time -> Narration -> One Hero on Screen -> On-Screen Text -> Camera & SFX). Show it to me
+first and ask if I want to attach 2–3 real photos or tweak any beat.
+- Take your time. Prioritize design, full-bleed immersion, smooth motion, and clarity over adding more stuff.
+- Before final delivery, inspect a 12-frame contact sheet covering every beat and camera move. Fix anything cluttered, boxed,
+overlapping, clipped, or jerky. Deliver the synced MP4 in the exact format above.
+
+

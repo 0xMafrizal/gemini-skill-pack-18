@@ -1,0 +1,13 @@
+AI GEEK — SKILL PACKAGE LICENSE & ATTRIBUTION NOTICE
+====================================================
+
+Skill Name: what-if-you-were-born-style-ai-geek
+Author / Brand: AI Geek
+
+Terms of Use:
+1. You are free to use this skill and its bundled starter scripts to create
+   personal or commercial animated videos.
+2. When sharing or redistributing this skill package, keep this LICENSE.txt,
+   INTEGRITY.sha256, and AI Geek attribution intact.
+3. Do not remove attribution or rebrand this skill package as your own original
+   creation.

@@ -1,0 +1,322 @@
+VOX-INSPIRED
+
+ANIMATION
+STYLE BIBLE
+Visual storytelling, editorial collage, motion systems, and production workflow
+
+VISUAL DNA
+
+TECHNIQUE LIBRARY
+
+PRODUCTION SOP
+
+Built from the uploaded VOX Animations prompt and the Crime Documentary Paper Engine source material. Practical interpretation and
+production recommendations are clearly separated from source-derived rules.
+
+VOX-INSPIRED PRODUCTION MANUAL • 1
+
+01 / Scope & source boundaries
+This handbook translates the uploaded material into a practical visual-production reference. The source
+documents provide a documentary paper-collage system, beat-based narration mapping, prompt structure,
+animation instructions, and staged production workflow. This is a VOX-inspired adaptation, not a claim that it
+reproduces Vox Media’s proprietary internal process or every Vox video style.
+
+Source-derived foundations
+• Hand-cut documentary paper collage on newsprint and archival-map surfaces.
+• Black-and-white halftone photo cutouts, rough edges, torn paper, tape, caption strips and stamps.
+• Restrained archival palette: tan, ink black, halftone gray, one hot-red signal accent and mustard-yellow
+secondary.
+• One hero visual per beat (about 70% weight), maximum 2–3 supporting elements, generous negative space.
+• Text in images is normally absent; only a short label (1–4 words) when it matters.
+• Each narration beat should communicate one visual idea; recurring subjects must be described consistently.
+
+Operational interpretation
+For explainer-style storytelling, use the collage system as a visual language, but choose the technique according
+to the information being explained: map for geography, timeline for chronology, scale comparison for quantities,
+diagram for systems, object metaphor for abstract concepts, and documentary photo for evidence or context.
+
+Core principle
+Do not decorate the narration. Visualize its meaning, relationships, scale, and cause-and-effect.
+
+VOX-INSPIRED PRODUCTION MANUAL • 2
+
+02 / Visual DNA
+Layer
+
+Rule / application
+
+Material
+
+Paper fibers, newsprint, map stock, tape, stamped ink. Matte, tactile, not glossy.
+
+Image treatment
+
+Photographic cutouts and archival halftone. Keep recognizable photographic character; avoid cartoon/vector simplificatio
+
+Palette
+
+Base: aged tan, black, gray. Signal: hot red. Secondary: mustard yellow. Add other colors only if the subject needs them
+
+Edge language
+
+Rough cut edges, torn-paper shapes, offset accents, small tape fragments. Use selectively, not on every asset.
+
+Typography
+
+Condensed bold labels or headline strips; typewriter caption strips for documentary notes. Keep text brief and legible.
+
+Lighting & depth
+
+Flat even documentary lighting. Soft separation shadows only; layered overlap creates shallow depth.
+
+Composition
+
+One hero (roughly 70% visual weight), 2–3 supporting items max, about 10% background interest, ample negative spac
+
+Consistency
+
+Recurring figure/object/location gets identical description, wardrobe, shape, and visual treatment across beats.
+
+Negative-space rule: leave room for motion, labels, or overlays. Never fill empty space with scraps just to make the frame look busy.
+
+VOX-INSPIRED PRODUCTION MANUAL • 3
+
+03 / Visual technique library
+Map reveal / location anchor
+Use when geography, borders, routes, distance, or territory matters. Start wide, reveal the relevant region, then
+isolate the route/area. Animate one signal layer at a time.
+
+Timeline / date sequence
+Use for chronology. Keep events aligned on a simple axis; emphasize only the current date. Avoid adding
+decorative dates that are not in the narration.
+
+Scale comparison
+Use for size, money, quantity, time, or impact. Match baselines and units; reveal the comparison cleanly so the
+viewer can judge it instantly
+
+Photo cutout / witness or subject
+Use for people, institutions, or historical context. Preserve identity and photo-like quality; crop and layer rather
+than caricature
+
+Object-led metaphor
+Use for abstract ideas. Choose one physical object that maps clearly to the concept; do not make the metaphor
+more complex than the narration
+
+Document / evidence reveal
+Use when a source, letter, chart, record, or artifact is central. Reveal a detail, highlight a specific line, then pull
+back to context
+
+Diagram / system explainer
+Use for processes, infrastructure, networks, mechanics, or cause and effect. Simplify to only the components
+necessary; animate sequence and connection
+
+Cutaway / layers
+Use to explain hidden structure, inside/outside, depth, or parts. Keep layers aligned and labels limited
+
+Split-screen / contrast
+Use for before-after, two sides, parallel events, competing explanations. Ensure both sides share a clear
+comparison axis
+
+Number / chart build
+Use for statistics. Build in steps, label units and source context, avoid misleading scale or unsupported precision
+
+Parallax paper depth
+Use for gentle dimensionality in collage scenes. Move foreground, middle and background at different restrained
+speeds; no fake 3D sculpting
+
+Red-string / connection board
+Use only when relationships are part of the story. Connections should encode actual links, not merely atmosphere
+
+Paper wipe / reveal transition
+Use paper strips, map folds, cloud cutouts or broad paper coverage to motivate the change between scenes;
+avoid generic transitions by default
+
+VOX-INSPIRED PRODUCTION MANUAL • 4
+
+04 / Motion & camera rules
+Motion should clarify the information, not compete with it. Use short staggered assembly, restrained settling,
+gentle camera pushes, pans with a clear target, and independent layer movement. Keep rigid paper shapes
+stable; do not stretch structures to simulate construction.
+
+Motion recipes
+Assemble
+Pieces enter in logical order with slight stagger, short travel, then settle. Use for structures, labels, diagrams.
+
+Reveal
+Cover or mask moves away; reveal the focal subject. The reveal should finish before the next information beat
+begins
+
+Emphasize
+Scale or position changes on one item only. Keep surrounding layout still so the signal is readable
+
+Follow / travel
+Subject moves in one direction with clear start, hold, and exit positions. Maintain consistent identity and shape
+
+Camera push
+Slow push toward a target. Keep essential labels inside frame and avoid sudden camera swings
+
+Parallax
+Foreground moves slightly faster than background; restrained enough to remain flat paper, not 3D
+
+Transition bridge
+Outgoing and incoming images share a visual connector: sky/map/paper strip/shape. Specify direction, coverage,
+start and end frame
+
+Final hold
+Finish on a composed frame; use subtle secondary movement only if it does not distract
+
+Animation guardrails
+• No random movement of every element.
+• No morphing of subjects or text unless requested.
+• No fake 3D, bevels, glossy surfaces, or heavy shadows in the paper-collage mode.
+• Do not add transition duration outside the total video duration.
+• Preserve exact labels, proportions, palette, scene order, and approved composition.
+
+VOX-INSPIRED PRODUCTION MANUAL • 5
+
+05 / Prompt framework
+Use a self-contained prompt for every scene or beat. It should name the idea, hero element, supporting elements,
+composition, palette/material, text rules, and animation readiness.
+
+IMAGE PROMPT TEMPLATE
+Create a premium editorial documentary paper-collage frame visualizing: [CORE IDEA]. Hero element:
+[ONE dominant visual, about 70% of visual weight]. Supporting elements: [maximum 2–3 meaningful
+items]. Composition: [placement, perspective, negative space, focal point]. Background: [aged
+newsprint / archival map / restrained surface]. Material: hand-cut photo paper, rough cut edges,
+halftone, visible fibers, tape or stamps only where relevant. Palette: tan, ink black, halftone
+gray, one hot-red signal accent, restrained mustard yellow. Keep text absent unless one factual
+short label is specified: [LABEL or NONE]. Flat 2D layered-paper appearance, matte, even
+documentary lighting, soft layer separation. Clean editorial frame, no clutter, no watermark, no
+logos, no extra text.
+
+IMAGE-TO-VIDEO TEMPLATE
+Animate the provided still into a restrained 2D paper-collage sequence. Treat the image as the
+approved composition and preserve its subjects, identity, proportions, palette, labels and paper
+textures. Action: [specific movement]. Start position: [x]. Direction: [direction]. Hold:
+[position and duration]. End: [position]. Camera: [static / gentle push / pan with target].
+Secondary movement: [only 1–2 layers, subtle]. No morphing, no redesign, no new objects, no text
+changes, no flicker, no camera teleport, no 3D conversion. End on a clean, stable composition.
+
+TRANSITION TEMPLATE
+Connect scene [A] to scene [B] using [shared element / paper wipe]. The element moves [direction]
+over [duration], fully covers the outgoing scene where needed, then reveals the incoming
+composition. Preserve both scenes' subject identity and artwork. No morphing. Start frame: [A]. End
+frame: [B].
+
+VOX-INSPIRED PRODUCTION MANUAL • 6
+
+06 / Storyboard blueprint
+Plan every beat before generating assets. The beat table is a review artifact and a production map, not a rigid
+template for every video.
+Beat
+
+Time
+
+Narration / idea
+
+Visual
+
+Technique
+
+Motion / transition
+
+Audio cue
+
+01
+
+00:00–00:03
+
+[exact words]
+
+[hero + support]
+
+[map / object / chart] [movement]
+
+[cue]
+
+02
+
+00:03–00:06
+
+[exact words]
+
+[visual idea]
+
+[technique]
+
+[movement]
+
+[cue]
+
+03
+
+00:06–00:09
+
+[exact words]
+
+[visual idea]
+
+[technique]
+
+[movement]
+
+[cue]
+
+Storyboard quality gate
+Check: each beat has one visual idea; visual technique matches information; labels are accurate and short;
+recurring subjects are consistent; movement is defined; transition is motivated; total timing includes transitions;
+sound cue is purposeful.
+
+Production workflow
+1. Brief & fact check: message, audience, duration, format, factual claims, references.
+2. Script: cold open, causal progression, sentence/idea clarity, accurate claims.
+3. Beat map: split narration into visual ideas; assign cumulative timecodes.
+4. Storyboard: choose one visual technique per beat and review before asset generation.
+5. Generate stills: keep style, recurring subjects, labels and aspect ratio consistent.
+6. Animate: use specific movement instructions; generate only approved beats.
+7. Edit: assemble timing, transitions, narration, sound effects and music if requested.
+8. QC: watch full sequence, inspect transitions, check readability, audio sync, black frames, duration and
+dimensions.
+9. Export & archive: final render, editable project if available, assets, prompt and version notes.
+
+VOX-INSPIRED PRODUCTION MANUAL • 7
+
+07 / Quality control checklist
+■ Does each visual explain the narration rather than decorate it?
+■ Is the hero focal point obvious in under one second?
+■ Are supporting elements limited and relevant?
+■ Are labels short, exact, and readable?
+■ Do recurring subjects maintain identical descriptions and appearance?
+■ Is the palette controlled and consistent?
+■ Does movement have a clear start, direction, hold and finish?
+■ Do transitions connect scenes without random wipes or morphs?
+■ Is the total duration exact, including transitions?
+■ Are sound effects synchronized and balanced?
+■ Any flicker, duplicated subject, missing layer, black frame, visual drift or text corruption?
+■ Does the final frame feel intentionally composed?
+
+08 / Practical prompt starter
+You are my editorial documentary animation art director. Use this handbook as the visual and
+production reference. Convert the approved narration into clear visual beats. For each beat, select
+the technique that best explains the information (map, timeline, comparison, diagram, photo cutout,
+object metaphor, document reveal, etc.). Keep a consistent hand-cut paper-collage world: archival
+tan, ink black, halftone gray, hot-red signal accent, restrained mustard yellow; photographic
+cutouts, paper fibers, rough edges and matte surfaces. One hero visual per beat, at most 2–3
+supporting items, generous negative space. Text is absent by default; only use a short accurate
+label when necessary. Plan motion with specific start, direction, hold, end and camera behavior. No
+clutter, no generic motion, no morphing or unnecessary 3D. First present the storyboard for
+approval. After approval, generate assets and assemble only using verified tools. Inspect the
+finished video and report what was actually verified, not what is assumed.
+
+Reference note
+The source PDF's VOX ANIMATIONS prompt is an engine prompt with staged states (niche, ideas, duration, script, voice, beats,
+prompts, universal video prompt, thumbnails). The Crime Documentary Paper Engine source provides the detailed collage rules, beat
+math, prompt closer and recurring-subject consistency. This handbook condenses those into a reusable production guide and adds
+practical interpretation for explainer-style animation.
+
+Source documents
+VOX ANIMATIONS.pdf (uploaded). Crime-Doc-Engine-Source-Material.pdf (uploaded).
+
+VOX-INSPIRED PRODUCTION MANUAL • 8
+
+
