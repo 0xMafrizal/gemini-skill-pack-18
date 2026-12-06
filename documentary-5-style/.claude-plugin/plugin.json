@@ -1,0 +1,6 @@
+{
+  "name": "archivereel",
+  "version": "1.0.0",
+  "description": "Turns a voiceover plus a folder of licensed historical photos into a narrated evidence-board documentary MP4 — one continuous camera, pinned photo cards, red annotations, typed labels, year and thesis slates, glitch end title, with optional vintage silent-film 2D animated inserts. Fresh code, not forked from any other plugin.",
+  "keywords": ["documentary", "video", "history", "motion-graphics", "evidence-board", "explainer", "voiceover", "archival-photos"]
+}
