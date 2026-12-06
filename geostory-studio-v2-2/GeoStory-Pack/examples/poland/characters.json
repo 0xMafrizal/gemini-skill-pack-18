@@ -1,0 +1,280 @@
+{
+ "characters": [
+  {
+   "id": "king",
+   "role": "Polish king (18th c. role)",
+   "skin": "pale",
+   "head": "round",
+   "hair": {
+    "style": "short",
+    "color": "#c8c4bc"
+   },
+   "facial": {
+    "style": "mustache",
+    "color": "#c8c4bc"
+   },
+   "eyewear": "none",
+   "garment": {
+    "type": "robe",
+    "color": "#8a1f2a",
+    "shirt": "#f2eee4",
+    "tie": "#d6b04a",
+    "trim": "gold",
+    "buttons": "none",
+    "sash": "#f2eee4"
+   },
+   "headwear": {
+    "type": "crown",
+    "color": "#d6b04a"
+   }
+  },
+  {
+   "id": "commander",
+   "role": "Polish insurgent commander 1794",
+   "skin": "light",
+   "head": "oval",
+   "hair": {
+    "style": "short",
+    "color": "#4a3a2a"
+   },
+   "facial": {
+    "style": "none",
+    "color": "#4a3a2a"
+   },
+   "eyewear": "none",
+   "garment": {
+    "type": "uniform",
+    "color": "#27406e",
+    "accent": "#d8d2c0",
+    "shirt": "#f2eee4",
+    "tie": "#8a1f2a",
+    "trim": "silver",
+    "buttons": "double",
+    "epaulettes": true
+   },
+   "headwear": {
+    "type": "bicorne",
+    "color": "#1d2b46"
+   }
+  },
+  {
+   "id": "envoy_ru",
+   "role": "Russian court envoy (generic)",
+   "skin": "light",
+   "head": "square",
+   "hair": {
+    "style": "short",
+    "color": "#5a3a2a"
+   },
+   "facial": {
+    "style": "beard",
+    "color": "#5a3a2a"
+   },
+   "eyewear": "none",
+   "garment": {
+    "type": "coat",
+    "color": "#2f6a4a",
+    "shirt": "#f2eee4",
+    "tie": "#8a1f2a",
+    "trim": "gold",
+    "buttons": "double"
+   },
+   "headwear": {
+    "type": "bicorne",
+    "color": "#1d3b2a"
+   }
+  },
+  {
+   "id": "envoy_pr",
+   "role": "Prussian court envoy (generic)",
+   "skin": "pale",
+   "head": "oval",
+   "hair": {
+    "style": "short",
+    "color": "#2a2a2e"
+   },
+   "facial": {
+    "style": "mustache",
+    "color": "#2a2a2e"
+   },
+   "eyewear": "none",
+   "garment": {
+    "type": "coat",
+    "color": "#26304f",
+    "shirt": "#f2eee4",
+    "tie": "#d8d2c0",
+    "trim": "silver",
+    "buttons": "double"
+   },
+   "headwear": {
+    "type": "bicorne",
+    "color": "#14192b"
+   }
+  },
+  {
+   "id": "envoy_au",
+   "role": "Austrian court envoy (generic)",
+   "skin": "light",
+   "head": "round",
+   "hair": {
+    "style": "short",
+    "color": "#8a6a4a"
+   },
+   "facial": {
+    "style": "none",
+    "color": "#8a6a4a"
+   },
+   "eyewear": "none",
+   "garment": {
+    "type": "coat",
+    "color": "#e8e2d0",
+    "shirt": "#ffffff",
+    "tie": "#6a4a8a",
+    "trim": "gold",
+    "buttons": "double"
+   },
+   "headwear": {
+    "type": "bicorne",
+    "color": "#e8e2d0"
+   }
+  },
+  {
+   "id": "legionary",
+   "role": "Polish legion writer in Italy 1797",
+   "skin": "light",
+   "head": "oval",
+   "hair": {
+    "style": "short",
+    "color": "#3a2a22"
+   },
+   "facial": {
+    "style": "mustache",
+    "color": "#3a2a22"
+   },
+   "eyewear": "none",
+   "garment": {
+    "type": "uniform",
+    "color": "#27406e",
+    "accent": "#f2eee4",
+    "shirt": "#f2eee4",
+    "tie": "#8a1f2a",
+    "trim": "none",
+    "buttons": "single",
+    "belt": true
+   },
+   "headwear": {
+    "type": "peaked_cap",
+    "color": "#27406e",
+    "badge": "star"
+   }
+  },
+  {
+   "id": "teacher",
+   "role": "village teacher",
+   "skin": "light",
+   "head": "oval",
+   "hair": {
+    "style": "bun",
+    "color": "#6a4a3a"
+   },
+   "facial": {
+    "style": "none",
+    "color": "#6a4a3a"
+   },
+   "eyewear": "none",
+   "garment": {
+    "type": "civilian",
+    "color": "#6a5a8a",
+    "shirt": "#f2eee4",
+    "trim": "none",
+    "belt": false
+   },
+   "headwear": {
+    "type": "none"
+   },
+   "female": true
+  },
+  {
+   "id": "scientist",
+   "role": "scientist 1898",
+   "skin": "pale",
+   "head": "oval",
+   "hair": {
+    "style": "bun",
+    "color": "#5a4430"
+   },
+   "facial": {
+    "style": "none",
+    "color": "#5a4430"
+   },
+   "eyewear": "none",
+   "garment": {
+    "type": "labcoat",
+    "color": "#2a2f3a",
+    "shirt": "#e8e4d8",
+    "tie": "#2a2f3a",
+    "trim": "none",
+    "buttons": "single"
+   },
+   "headwear": {
+    "type": "none"
+   },
+   "female": true
+  },
+  {
+   "id": "chief",
+   "role": "Polish chief of state 1918",
+   "skin": "light",
+   "head": "square",
+   "hair": {
+    "style": "short",
+    "color": "#8a8a88"
+   },
+   "facial": {
+    "style": "mustache",
+    "color": "#8a8a88"
+   },
+   "eyewear": "none",
+   "garment": {
+    "type": "uniform",
+    "color": "#6a7280",
+    "accent": "#d8d2c0",
+    "shirt": "#d8d4c0",
+    "tie": "#3a3a3a",
+    "trim": "none",
+    "buttons": "double",
+    "belt": true
+   },
+   "headwear": {
+    "type": "peaked_cap",
+    "color": "#6a7280",
+    "badge": "star"
+   }
+  },
+  {
+   "id": "citizen",
+   "role": "Polish citizen",
+   "skin": "light",
+   "head": "round",
+   "hair": {
+    "style": "short",
+    "color": "#6a4a2a"
+   },
+   "facial": {
+    "style": "stubble",
+    "color": "#6a4a2a"
+   },
+   "eyewear": "none",
+   "garment": {
+    "type": "civilian",
+    "color": "#7a3a3a",
+    "shirt": "#d9d2b8",
+    "trim": "none",
+    "belt": true
+   },
+   "headwear": {
+    "type": "none"
+   }
+  }
+ ]
+}

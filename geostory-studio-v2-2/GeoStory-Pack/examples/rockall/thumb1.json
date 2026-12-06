@@ -1,0 +1,87 @@
+{
+ "workspace": "/home/user/GeoStory-Pack/workspace/rockall",
+ "format": "9x16",
+ "t": 2.0,
+ "shot": {
+  "type": "map",
+  "plate": "rockc",
+  "camera": [
+   {
+    "t": 0,
+    "lonlat": [
+     -13.6886,
+     57.59671808743466
+    ],
+    "view_km": 0.085,
+    "rot": 0.25,
+    "pitch": 0.55,
+    "yaw": 0.06
+   }
+  ],
+  "fx": [
+   {
+    "type": "swell",
+    "lonlat": [
+     -13.6886,
+     57.5967
+    ],
+    "radius_km": 0.0165,
+    "t0": 0,
+    "t1": 9,
+    "period": 2.2,
+    "rings": 4,
+    "width": 7
+   }
+  ],
+  "actors": [
+   {
+    "id": "fl",
+    "kind": "flag",
+    "design": "uk",
+    "size_km": 0.01,
+    "keys": [
+     {
+      "t": 0,
+      "lonlat": [
+       -13.68857485485054,
+       57.59673165301065
+      ]
+     }
+    ],
+    "show": [
+     0,
+     9
+    ]
+   }
+  ],
+  "layers": []
+ },
+ "characters": [
+  {
+   "id": "officer",
+   "state": "shock",
+   "x": 0.27,
+   "h": 0.44,
+   "y": 1.0
+  },
+  {
+   "id": "naturalist",
+   "state": "point",
+   "x": 0.76,
+   "h": 0.44,
+   "y": 1.0,
+   "flip": true
+  }
+ ],
+ "text": {
+  "words": [
+   "WHOSE",
+   "ROCK?"
+  ],
+  "highlight": [
+   "ROCK?"
+  ],
+  "pos": "top",
+  "size": 112
+ }
+}

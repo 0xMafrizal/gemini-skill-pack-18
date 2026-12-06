@@ -1,0 +1,242 @@
+{
+ "characters": [
+  {
+   "id": "general",
+   "role": "Argentine junta general",
+   "skin": "tan",
+   "head": "square",
+   "hair": {
+    "style": "short",
+    "color": "#2a1d19"
+   },
+   "facial": {
+    "style": "mustache",
+    "color": "#2a1d19"
+   },
+   "eyewear": "aviator",
+   "garment": {
+    "type": "uniform",
+    "color": "#4a5a3a",
+    "accent": "#e6b830",
+    "shirt": "#e8e4d4",
+    "tie": "#2a2a2a",
+    "trim": "gold",
+    "medals": true,
+    "buttons": "double"
+   },
+   "headwear": {
+    "type": "peaked_cap",
+    "color": "#4a5a3a",
+    "badge": "crest"
+   }
+  },
+  {
+   "id": "admiral",
+   "role": "Argentine navy admiral",
+   "skin": "light",
+   "head": "oval",
+   "hair": {
+    "style": "short",
+    "color": "#3a3a3a"
+   },
+   "facial": {
+    "style": "mustache",
+    "color": "#3a3a3a"
+   },
+   "garment": {
+    "type": "uniform",
+    "color": "#14203f",
+    "accent": "#e6b830",
+    "shirt": "#ffffff",
+    "tie": "#14203f",
+    "trim": "gold",
+    "medals": true,
+    "buttons": "double"
+   },
+   "headwear": {
+    "type": "peaked_cap",
+    "color": "#ffffff",
+    "badge": "anchor"
+   }
+  },
+  {
+   "id": "pm",
+   "role": "British prime minister (generic role)",
+   "skin": "pale",
+   "female": true,
+   "head": "oval",
+   "hair": {
+    "style": "side",
+    "color": "#d2bd8c"
+   },
+   "garment": {
+    "type": "suit",
+    "color": "#1f3f7a",
+    "shirt": "#f6f6f2",
+    "tie": "#c43b4a",
+    "trim": "silver"
+   },
+   "headwear": {
+    "type": "none"
+   }
+  },
+  {
+   "id": "marine",
+   "role": "Royal Marine",
+   "skin": "light",
+   "head": "square",
+   "hair": {
+    "style": "none"
+   },
+   "facial": {
+    "style": "stubble"
+   },
+   "garment": {
+    "type": "uniform",
+    "color": "#4f5a3a",
+    "accent": "#222",
+    "shirt": "#d8d4c0",
+    "tie": "#3a3a2a",
+    "trim": "none",
+    "buttons": "single",
+    "epaulettes": false,
+    "belt": true
+   },
+   "headwear": {
+    "type": "beret",
+    "color": "#3f6a3a"
+   }
+  },
+  {
+   "id": "conscript",
+   "role": "young Argentine soldier",
+   "skin": "tan",
+   "head": "round",
+   "hair": {
+    "style": "none"
+   },
+   "facial": {
+    "style": "none"
+   },
+   "garment": {
+    "type": "uniform",
+    "color": "#8a7a54",
+    "accent": "#222",
+    "shirt": "#d8d4c0",
+    "tie": "#3a3a2a",
+    "trim": "none",
+    "buttons": "single",
+    "epaulettes": false,
+    "belt": true
+   },
+   "headwear": {
+    "type": "helmet",
+    "color": "#6a6a4a"
+   }
+  },
+  {
+   "id": "islander",
+   "role": "Falkland islander farmer",
+   "skin": "pale",
+   "head": "round",
+   "hair": {
+    "style": "short",
+    "color": "#8a6a3a"
+   },
+   "facial": {
+    "style": "stubble"
+   },
+   "garment": {
+    "type": "civilian",
+    "color": "#6a5a3a",
+    "shirt": "#d9d2b8",
+    "trim": "none",
+    "belt": true
+   },
+   "headwear": {
+    "type": "none"
+   }
+  },
+  {
+   "id": "worker",
+   "role": "scrap metal worker",
+   "skin": "tan",
+   "head": "round",
+   "hair": {
+    "style": "short",
+    "color": "#2a1d19"
+   },
+   "facial": {
+    "style": "stubble"
+   },
+   "garment": {
+    "type": "civilian",
+    "color": "#b8651c",
+    "shirt": "#d9d2b8",
+    "trim": "none",
+    "belt": true
+   },
+   "headwear": {
+    "type": "hardhat",
+    "color": "#e6b830"
+   }
+  },
+  {
+   "id": "rn_officer",
+   "role": "Royal Navy officer",
+   "skin": "light",
+   "head": "oval",
+   "hair": {
+    "style": "short",
+    "color": "#6a4a2a"
+   },
+   "facial": {
+    "style": "beard",
+    "color": "#6a4a2a"
+   },
+   "garment": {
+    "type": "uniform",
+    "color": "#14203f",
+    "accent": "#e6b830",
+    "shirt": "#ffffff",
+    "tie": "#14203f",
+    "trim": "gold",
+    "buttons": "double"
+   },
+   "headwear": {
+    "type": "peaked_cap",
+    "color": "#ffffff",
+    "badge": "anchor"
+   }
+  },
+  {
+   "id": "general_ar",
+   "role": "Argentine army officer (field)",
+   "skin": "tan",
+   "head": "square",
+   "hair": {
+    "style": "short",
+    "color": "#2a1d19"
+   },
+   "facial": {
+    "style": "mustache",
+    "color": "#2a1d19"
+   },
+   "garment": {
+    "type": "uniform",
+    "color": "#6a7a4a",
+    "accent": "#e6b830",
+    "shirt": "#e8e4d4",
+    "tie": "#2a2a2a",
+    "trim": "gold",
+    "medals": true,
+    "buttons": "double"
+   },
+   "headwear": {
+    "type": "beret",
+    "color": "#4a5a3a",
+    "badge": "star"
+   }
+  }
+ ]
+}

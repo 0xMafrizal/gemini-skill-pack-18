@@ -1,0 +1,190 @@
+{
+ "characters": [
+  {
+   "id": "officer",
+   "role": "Royal Navy officer",
+   "skin": "light",
+   "head": "oval",
+   "hair": {
+    "style": "short",
+    "color": "#6a4a2a"
+   },
+   "facial": {
+    "style": "beard",
+    "color": "#6a4a2a"
+   },
+   "garment": {
+    "type": "uniform",
+    "color": "#14203f",
+    "accent": "#e6b830",
+    "shirt": "#ffffff",
+    "tie": "#14203f",
+    "trim": "gold",
+    "buttons": "double"
+   },
+   "headwear": {
+    "type": "peaked_cap",
+    "color": "#ffffff",
+    "badge": "anchor"
+   }
+  },
+  {
+   "id": "marine",
+   "role": "Royal Marine",
+   "skin": "light",
+   "head": "square",
+   "hair": {
+    "style": "none"
+   },
+   "facial": {
+    "style": "stubble"
+   },
+   "garment": {
+    "type": "uniform",
+    "color": "#4f5a3a",
+    "accent": "#222",
+    "shirt": "#d8d4c0",
+    "tie": "#3a3a2a",
+    "trim": "none",
+    "buttons": "single",
+    "epaulettes": false,
+    "belt": true
+   },
+   "headwear": {
+    "type": "beret",
+    "color": "#3f6a3a"
+   }
+  },
+  {
+   "id": "naturalist",
+   "role": "naturalist (field biologist)",
+   "skin": "pale",
+   "head": "oval",
+   "hair": {
+    "style": "short",
+    "color": "#9a9a96"
+   },
+   "facial": {
+    "style": "beard",
+    "color": "#9a9a96"
+   },
+   "eyewear": "round",
+   "garment": {
+    "type": "coat",
+    "color": "#6b5b3e",
+    "shirt": "#d9d2b8",
+    "tie": "#5a4a30",
+    "trim": "none",
+    "buttons": "single"
+   },
+   "headwear": {
+    "type": "none"
+   }
+  },
+  {
+   "id": "spy",
+   "role": "Cold War observer (generic)",
+   "skin": "light",
+   "head": "square",
+   "hair": {
+    "style": "short",
+    "color": "#2a2a2e"
+   },
+   "facial": {
+    "style": "none",
+    "color": "#2a2a2e"
+   },
+   "eyewear": "aviator",
+   "garment": {
+    "type": "coat",
+    "color": "#4a4f57",
+    "shirt": "#d8d8d4",
+    "tie": "#2a2a2e",
+    "trim": "none",
+    "buttons": "double"
+   },
+   "headwear": {
+    "type": "fedora",
+    "color": "#33363c"
+   }
+  },
+  {
+   "id": "veteran",
+   "role": "former soldier, lone sailor",
+   "skin": "light",
+   "head": "square",
+   "hair": {
+    "style": "short",
+    "color": "#5a4a3a"
+   },
+   "facial": {
+    "style": "beard",
+    "color": "#5a4a3a"
+   },
+   "eyewear": "none",
+   "garment": {
+    "type": "civilian",
+    "color": "#a3472f",
+    "shirt": "#d9d2b8",
+    "trim": "none",
+    "belt": true
+   },
+   "headwear": {
+    "type": "beret",
+    "color": "#7a2630"
+   }
+  },
+  {
+   "id": "official",
+   "role": "Scottish government official",
+   "skin": "light",
+   "head": "oval",
+   "hair": {
+    "style": "side",
+    "color": "#6a4a2c"
+   },
+   "facial": {
+    "style": "none",
+    "color": "#6a4a2c"
+   },
+   "eyewear": "none",
+   "garment": {
+    "type": "suit",
+    "color": "#27324f",
+    "shirt": "#f2f2ee",
+    "tie": "#4a6a8a",
+    "trim": "silver"
+   },
+   "headwear": {
+    "type": "none"
+   },
+   "female": true
+  },
+  {
+   "id": "fisher",
+   "role": "Irish trawler skipper",
+   "skin": "tan",
+   "head": "round",
+   "hair": {
+    "style": "short",
+    "color": "#7a5a3a"
+   },
+   "facial": {
+    "style": "stubble",
+    "color": "#7a5a3a"
+   },
+   "eyewear": "none",
+   "garment": {
+    "type": "civilian",
+    "color": "#2f5d4a",
+    "shirt": "#d9d2b8",
+    "trim": "none",
+    "belt": true
+   },
+   "headwear": {
+    "type": "beret",
+    "color": "#1d2b3a"
+   }
+  }
+ ]
+}

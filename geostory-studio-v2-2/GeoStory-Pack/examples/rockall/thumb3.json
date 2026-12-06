@@ -1,0 +1,86 @@
+{
+ "workspace": "/home/user/GeoStory-Pack/workspace/rockall",
+ "format": "9x16",
+ "t": 2.0,
+ "shot": {
+  "type": "map",
+  "plate": "rockc",
+  "camera": [
+   {
+    "t": 0,
+    "lonlat": [
+     -13.688667053731889,
+     57.59668191256534
+    ],
+    "view_km": 0.058,
+    "rot": -0.15,
+    "pitch": 0.58,
+    "yaw": -0.05
+   }
+  ],
+  "fx": [
+   {
+    "type": "swell",
+    "lonlat": [
+     -13.6886,
+     57.5967
+    ],
+    "radius_km": 0.0165,
+    "t0": 0,
+    "t1": 9,
+    "period": 1.8,
+    "rings": 4,
+    "width": 8
+   }
+  ],
+  "actors": [
+   {
+    "id": "pod",
+    "kind": "prop",
+    "asset": "pod",
+    "size_km": 0.0085,
+    "keys": [
+     {
+      "t": 0,
+      "lonlat": [
+       -13.688717344030806,
+       57.596667442617616
+      ]
+     }
+    ],
+    "show": [
+     0,
+     9
+    ],
+    "ay": 0.9
+   }
+  ],
+  "layers": []
+ },
+ "characters": [
+  {
+   "id": "veteran",
+   "state": "worried",
+   "x": 0.5,
+   "h": 0.42,
+   "y": 1.0
+  }
+ ],
+ "badge": {
+  "text": "1985",
+  "x": 0.84,
+  "y": 0.4
+ },
+ "text": {
+  "words": [
+   "40",
+   "DAYS",
+   "ALONE"
+  ],
+  "highlight": [
+   "ALONE"
+  ],
+  "pos": "top",
+  "size": 112
+ }
+}

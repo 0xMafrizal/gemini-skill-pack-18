@@ -1,0 +1,159 @@
+{
+ "workspace": "/home/user/GeoStory-Pack/workspace/rockall",
+ "format": "9x16",
+ "t": 3.0,
+ "shot": {
+  "type": "map",
+  "plate": "natw",
+  "camera": [
+   {
+    "t": 0,
+    "lonlat": [
+     -12.5,
+     59.2
+    ],
+    "view_km": 1500,
+    "rot": 0.1,
+    "pitch": 0.5,
+    "yaw": 0.05
+   }
+  ],
+  "layers": [
+   {
+    "type": "region",
+    "name": "United Kingdom",
+    "color": [
+     70,
+     125,
+     255
+    ],
+    "t0": 0,
+    "line": [
+     0,
+     0.1
+    ],
+    "fill": [
+     0,
+     0.1
+    ],
+    "fill_a": 0.85
+   },
+   {
+    "type": "region",
+    "name": "Ireland",
+    "color": [
+     30,
+     215,
+     110
+    ],
+    "t0": 0,
+    "line": [
+     0,
+     0.1
+    ],
+    "fill": [
+     0,
+     0.1
+    ],
+    "fill_a": 0.72
+   },
+   {
+    "type": "region",
+    "name": "Iceland",
+    "color": [
+     70,
+     225,
+     245
+    ],
+    "t0": 0,
+    "line": [
+     0,
+     0.1
+    ],
+    "fill": [
+     0,
+     0.1
+    ],
+    "fill_a": 0.72
+   },
+   {
+    "type": "region",
+    "name": "Faeroe",
+    "color": [
+     255,
+     100,
+     135
+    ],
+    "t0": 0,
+    "line": [
+     0,
+     0.1
+    ],
+    "fill": [
+     0,
+     0.1
+    ],
+    "fill_a": 0.72
+   },
+   {
+    "type": "marker",
+    "lonlat": [
+     -13.6886,
+     57.5967
+    ],
+    "t0": 0,
+    "color": [
+     255,
+     240,
+     220
+    ]
+   }
+  ],
+  "fx": [
+   {
+    "type": "zone",
+    "lonlat": [
+     -13.6886,
+     57.5967
+    ],
+    "radius_km": 150,
+    "t0": 0,
+    "t1": 9,
+    "fill_a": 0.16,
+    "color": [
+     255,
+     236,
+     190
+    ]
+   }
+  ]
+ },
+ "characters": [
+  {
+   "id": "official",
+   "state": "point",
+   "x": 0.17,
+   "h": 0.28,
+   "y": 1.0
+  },
+  {
+   "id": "fisher",
+   "state": "angry",
+   "x": 0.83,
+   "h": 0.28,
+   "y": 1.0,
+   "flip": true
+  }
+ ],
+ "text": {
+  "words": [
+   "FOUR",
+   "COUNTRIES"
+  ],
+  "highlight": [
+   "COUNTRIES"
+  ],
+  "pos": "top",
+  "size": 104
+ }
+}
