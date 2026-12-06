@@ -61,7 +61,7 @@ Once the user uploads their MP3 voiceover:
      - **ZERO flat skin-colored rectangles above eyes or oval sticker patches around mouths.**
      - **Dialogue-Only Lip-Sync:** Set `speaking=True` ONLY during that character's actual spoken dialogue lines—NEVER lip-sync characters to the narrator, and NEVER put talking mouths on animals.
    - Keep camera shake **subtle and tasteful** (`3–7px` micro-shake ONLY on peak impacts, gunshots, explosions, or shouts—never heavy jitter).
-   - Apply radial zoom-blur / whip-pan blur on major cuts, cinematic vignette before captions, and razor-sharp white single-word pop-in captions **last** above all blur/vignette layers. Captions use the bundled Montserrat ExtraBold (`assets/fonts/Montserrat-ExtraBold.ttf`), one word per caption, **lowercase only, no punctuation** — never uppercase, never DejaVu/Nunito.
+   - Apply radial zoom-blur / whip-pan blur on major cuts, cinematic vignette before captions, and razor-sharp white single-word pop-in captions **last** above all blur/vignette layers. Captions use the bundled Montserrat ExtraBold (`assets/fonts/Montserrat-ExtraBold.ttf`), one word per caption, **lowercase only, no punctuation** — never uppercase, never DejaVu/Nunito. Caption position is locked: horizontally centered at about 68% of frame height — never lower it.
 5. **Mix Layered Audio & Visual QA:**
    - Mix a subtle storytelling underscore + clearly hearable, selective diegetic SFX (only where fitting: drums, coin/mug clinks, wooden latches, musket cracks, cannon blasts, water splashes, pin drop, closing sting) under the voiceover.
    - Mux into H.264 (`libx264`, `yuv420p`, CRF 19) + AAC 192 kbps MP4 and visually inspect a 6-frame sampled QA contact sheet before delivering.
