@@ -153,3 +153,26 @@ Read `reference/publishing.md`. Write `09_publish/publish.md`: 5 title options a
 - A sound effect clicks or drowns the voice: lower its `db` by 4, or shorten `dur`.
 - Render fails: run `npx remotion render src/index.ts Voggle out.mp4 --props=props.json` inside `$SK/engine` to see the full error.
 - `quick_check` says the render is older than the timeline: you changed the beats after rendering; render again.
+
+## Aturan Thumbnail / Cover (dikunci BOS 7 Des 2026)
+- Font: Montserrat ExtraBold. Huruf besar semua, maks 2 baris.
+- Ukuran judul: 90px di lebar 1080. Jangan 100px (kegedean).
+- Tanpa watermark di thumbnail. "GERONIMOLOGI" hanya di video.
+- Saturasi global 0,85. Jangan warna saturasi tinggi AI.
+- Thumbnail: 1080x1920 (9:16), PNG. HD 2x: 2160x3840.
+- Video: 1080x1920 30fps, target ~20 Mbps (CRF 18 atau lebih rendah), ~165 MB untuk 66 detik.
+- Preview ringan: 720x1280, CRF 24, ~0,8 Mbps.
+
+
+## Tambahan aturan thumbnail (BOS 8 Des 2026)
+- Judul thumbnail/cover: putih semua (#FFFFFF), tanpa warna lain di huruf (jangan kuning/emas/merah/biru — AI slop). Outline/shadow hitam tipis boleh. Background terang: hitam #111111.
+- Zona aman grid IG & TikTok (3:4): semua elemen penting wajib di dalam y 240-1680 (skala 1920). Atas 0-240 dan bawah 1680-1920 kepotong. Pojok kanan atas (ikon play) dan kiri bawah (angka views) jangan ditutup elemen penting. YT Shorts penuh 9:16.
+
+## Zona aman teks hook — tengah (BOS 8 Des 2026)
+- Teks hook di y 750-1200, lebar maks 690px, rata tengah (pusat y ~960). Batas keras: teks jangan di atas y 300 / di bawah y 1650. Gambar boleh full-bleed, kepotong dikit bawah ok.
+
+## Tanpa plate/band hitam di belakang judul (BOS 8 Des 2026)
+- Judul tanpa plate/band/kotak hitam — teks langsung di atas foto, putih + outline hitam tipis. Warna font hanya netral, jangan mencolok.
+
+## Satu thumbnail buat semua platform (BOS 8 Des 2026)
+- 1 file cover 1080x1920 dipakai sama di IG, TikTok, dan YT Shorts — jangan buat versi terpisah. Layout wajib lolos simulasi 3 platform.
